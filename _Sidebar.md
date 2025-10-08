@@ -1,5 +1,5 @@
 # 🏠 Home
-- [📄 Home](home.md)
+- [📄 Home](https://github.com/dev-adalz/full-stack-roadmap/wiki)
 
 # ⚛ Frontend
 - [Frontend](frontend.md)
